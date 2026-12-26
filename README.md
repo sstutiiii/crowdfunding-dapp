@@ -4,7 +4,7 @@ A decentralized crowdfunding application built using Solidity and Ethereum techn
 
 ## 🚀 Live Demo
 
-[Open Crowd Fund]()
+[Open Crowd Fund](https://sstutiiii.github.io/crowdfunding-dapp/)
 
 ## 📌 Project Overview
 
