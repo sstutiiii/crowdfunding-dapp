@@ -81,7 +81,7 @@ The contract source should be renamed to `CrowdFunding.sol` for clarity.
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sstutiiii/crowdfunding-dapp
 ```
 
 2. Open the project directory.
