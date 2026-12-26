@@ -120,7 +120,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 
 B.Sc. (Hons.) Computer Science
 
-[GitHub Profile](YOUR_GITHUB_PROFILE_URL)
+[GitHub Profile](https://github.com/sstutiiii)
 
 ---
 
